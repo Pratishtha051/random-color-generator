@@ -26,13 +26,5 @@ A simple project I built to explore DOM manipulation and localStorage in JavaScr
 - Writing clean and responsive CSS layouts
 
 
-## Suggested next improvements (for interview talking points)
-- Add a gradient generator mode
-- Add export/import for favorites
-- Unit tests (Jest) for utility functions (e.g., `rgbToHex`)
-- Add a simple backend to sync favorites (demo of a full-stack capability)
-
-
-
 🧠 Built while practicing JavaScript fundamentals and UI design.
 
