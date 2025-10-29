@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Random Color Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="card header">
+      <h1>Random Color Generator</h1>
+      <p class="subtitle">Generate, copy, save favorites, and re-use colors — built with vanilla HTML/CSS/JS.</p>
+    </header>
+
+    <section class="card preview-card" aria-live="polite">
+      <div id="colorPreview" class="color-preview" role="img" aria-label="Color preview"></div>
+      <div class="color-info">
+        <div class="codes">
+          <div class="code-line">
+            <span class="label">RGB</span>
+            <code id="rgbCode">rgb(0, 0, 0)</code>
+          </div>
+          <div class="code-line">
+            <span class="label">HEX</span>
+            <code id="hexCode">#000000</code>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="generateBtn" class="btn primary" aria-label="Generate a new color">Generate</button>
+          <button id="copyBtn" class="btn" aria-label="Copy color code">Copy</button>
+          <button id="favBtn" class="btn" aria-pressed="false" aria-label="Add to favorites">★ Favorite</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card lists">
+      <div class="list-col">
+        <h3>History (Last 5)</h3>
+        <ul id="historyList" class="swatch-list" aria-label="Color history"></ul>
+      </div>
+
+      <div class="list-col">
+        <h3>Favorites</h3>
+        <ul id="favList" class="swatch-list" aria-label="Favorite colors"></ul>
+      </div>
+    </section>
+
+    <footer class="card footer">
+      <small>Built with ❤️ • HTML • CSS • JavaScript</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
